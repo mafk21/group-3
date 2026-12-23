@@ -5,7 +5,7 @@ MAX_MEMBERS = 5
 SIGNUP_CLOSES_HOURS_BEFORE = 48
 GRACE_HOURS = 24
 
-
+# Check if a team meets all registration requirements.
 def can_register(members: int, has_designer: bool, hours_before_start: int) -> bool:
     """Return True if a new team is allowed to register.
 

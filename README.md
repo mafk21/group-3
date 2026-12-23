@@ -48,6 +48,8 @@ team_status(2, 24)        # 'cancelled'
 2. Commit the change on your branch, run `python -m pytest -q`, and open a pull request using the template. For a fix, include `Closes #<issue-number>` in the PR description.
 3. Ask a teammate to review and approve the pull request before someone other than its author merges it.
 
+## This project uses Python.
+
 ## Team
 
 | Member | Role |
